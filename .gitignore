@@ -1,0 +1,32 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Backend
+backend/target/
+backend/.local/
+backend/logs/
+*.log
+
+# Frontend
+node_modules/
+build/
+dist/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+
+# User uploaded files
+backend/uploads/

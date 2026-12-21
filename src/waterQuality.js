@@ -1,0 +1,38 @@
+export const demoReadings = [
+  {
+    id: "ph",
+    label: "pH",
+    value: 7.2,
+    unit: "pH",
+    status: "Safe",
+    band: "Illustrative safe band: 6.5 - 8.5",
+    history: [7.0, 7.1, 7.3, 7.2, 7.1, 7.2],
+  },
+  {
+    id: "tds",
+    label: "Total dissolved solids",
+    value: 620,
+    unit: "mg/L",
+    status: "Warning",
+    band: "Illustrative warning band: 501 - 1000 mg/L",
+    history: [420, 480, 535, 570, 600, 620],
+  },
+  {
+    id: "turbidity",
+    label: "Turbidity",
+    value: 8.2,
+    unit: "NTU",
+    status: "Warning",
+    band: "Illustrative warning band: 5.1 - 10 NTU",
+    history: [2.4, 3.1, 4.8, 6.2, 7.4, 8.2],
+  },
+  {
+    id: "temperature",
+    label: "Temperature",
+    value: 31.6,
+    unit: "°C",
+    status: "Critical",
+    band: "Illustrative critical demo band: above 30 °C",
+    history: [22.1, 23.8, 26.4, 28.7, 30.5, 31.6],
+  },
+];
