@@ -1,4 +1,4 @@
-﻿import { Route, Routes } from "react-router-dom"
+import { Route, Routes } from "react-router-dom"
 import Navbar from "./Navbar"
 import About from "./pages/About"
 import Complaint from "./pages/Complaint"
